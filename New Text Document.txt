@@ -1,0 +1,65 @@
+REQ SPEND BREAKDOWN 1.1.2024-9.4.2025.xlsx
+ 
+REQ APPROVAL TIME 1.1.2024-9.4.2025.csv
+ 
+REQS APPROVED VS DENIED 1.1.2024-9.4.2025.csv
+ 
+Let me know if you need any additional data....or useless trivia (I have that, too).
+ 
+Ok the new 1-year data in in the new app, however it wrecked the Analysis page. Ingested too much. So give me some time to fix that. I can in the meantime give you a report on the big three, and some other relevant data from the csv files. 
+ 
+Thanks for all of your hard work on this Samule. Sorry my data wrecked your page .
+ 
+No issue, its back up. 
+ 
+Great job!!
+ 
+but its at 100% confidence with $54 Million of spending over the year period that it needs to analyze
+ 
+WHOA!! That's a whole lot of spending!!!
+ 
+Yes, lot of spending
+ 
+The data is skewed...
+ 
+PR1307561 (VUTEQ) - Same $1.6M entry appears 5+ times
+PR1038584 (Allied Security) - Same $4.1M entry repeated 5+ times
+PR1079750 (Carter Logistics) - Same $11M entry repeated 5+ times
+PR1092083 (Green Metals) - Same $3.3M entry repeated 5+ times
+ 
+Unless those are just monthly invoices for blanket POs?
+ 
+Yes....you will find that same thing for many PRs. It's line items or invoices.
+ 
+Could be, the issue is that the total spend for that period (if all items are added together) is $13,333,741,473.18
+ 
+Let me check the data. I'll tell you what's going on
+ 
+There are several duplicate POs but barely any duplicate items. 
+ 
+which report are you looking at? The spend breakdown?
+ 
+thats the cleaned version. Not the original data
+REQ SPEND BREAKDOWN 1.1.20249.4.2025.xlsx
+ 
+Yeah spend breakdown
+ 
+The duplicate POs are line items in one PO. The Ariba System will not allow duplicate PO#s. It will allow multiple PR versions.
+ 
+sum(Requisition Spend)  is the column that i am looking at for the total spend
+ 
+I searched PR1307561 in the data file. The number of instances correlates directly to the number of invoices submitted against the PO. Here are the rows: 
+ 
+Here are the invoices: 
+ 
+Total spend for that PR is 
+ 
+The total spend for all 4 of those PRs is $19.7M
+ 
+Each appearance on the spreadsheet is an invoice. The total amount shown is the total amount of the PR.
+ 
+Let me look at another PR and verify...
+ 
+PR1079750 appears in spreadsheet 12 times. That corresponds with 12 invoices. Total spend is just over $11M:
+ 
+ 
